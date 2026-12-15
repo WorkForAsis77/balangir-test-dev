@@ -36,7 +36,8 @@ export function ContactSection() {
   const { t } = useApp();
   const [formData, setFormData] = useState<EnquiryFormState>(INITIAL_FORM);
   const [errors, setErrors] = useState<FormErrors>({});
-  const [submittedRef, setSubmittedRef] = useState<string | null>(null);
+  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [submittedMailtoUrl, setSubmittedMailtoUrl] = useState<string | null>(null);
 
   const validate = (data: EnquiryFormState): FormErrors => {
     const newErrors: FormErrors = {};
@@ -94,10 +95,25 @@ export function ContactSection() {
       return;
     }
 
-    const randomCode = Math.floor(100000 + Math.random() * 900000);
-    setSubmittedRef(`BLG-MIHMS-${randomCode}`);
+    const emailSubject = formData.subject.trim();
+    const emailBody = [
+      `Full Name: ${formData.name.trim()}`,
+      `Mobile Number: ${formData.mobile.trim()}`,
+      `Email Address: ${formData.email.trim()}`,
+      "",
+      "Message:",
+      formData.message.trim(),
+    ].join("\n");
+
+    const mailtoUrl = `mailto:${t.contact.cards.emailValue}?subject=${encodeURIComponent(
+      emailSubject
+    )}&body=${encodeURIComponent(emailBody)}`;
+
+    setIsSubmitted(true);
+    setSubmittedMailtoUrl(mailtoUrl);
     setErrors({});
     setFormData(INITIAL_FORM);
+    window.location.href = mailtoUrl;
   };
 
   const handleReset = () => {
@@ -150,7 +166,7 @@ export function ContactSection() {
               {t.contact.cards.phoneTitle}
             </h3>
             <a
-              href="tel:+916652232245"
+              href="tel:06652230263"
               className="text-sm sm:text-base font-semibold text-brand-topbar hover:text-brand-primary transition"
             >
               {t.contact.cards.phoneValue}
@@ -168,7 +184,7 @@ export function ContactSection() {
               {t.contact.cards.emailTitle}
             </h3>
             <a
-              href="mailto:cdmo.balangir@odisha.gov.in"
+              href="mailto:nhmbalangir@gmail.com"
               className="text-sm font-semibold text-brand-topbar hover:text-brand-primary break-all transition"
             >
               {t.contact.cards.emailValue}
@@ -241,7 +257,7 @@ export function ContactSection() {
             </div>
 
             <div className="p-6">
-              {submittedRef ? (
+              {isSubmitted ? (
                 <div
                   role="status"
                   aria-live="polite"
@@ -256,16 +272,22 @@ export function ContactSection() {
                   <p className="text-sm text-emerald-800 max-w-lg mx-auto leading-relaxed">
                     {t.contact.form.success.body}
                   </p>
-                  <div className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-emerald-200 text-sm font-semibold text-brand-primary">
-                    <span>{t.contact.form.success.referenceLabel}:</span>
-                    <span className="font-mono text-brand-topbar">
-                      {submittedRef}
-                    </span>
-                  </div>
-                  <div className="pt-2">
+                  <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
+                    {submittedMailtoUrl && (
+                      <a
+                        href={submittedMailtoUrl}
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-accent to-brand-accent-dark text-white text-sm font-semibold hover:brightness-105 transition"
+                      >
+                        <Mail className="w-4 h-4" aria-hidden="true" />
+                        <span>{t.contact.cards.emailValue}</span>
+                      </a>
+                    )}
                     <button
                       type="button"
-                      onClick={() => setSubmittedRef(null)}
+                      onClick={() => {
+                        setIsSubmitted(false);
+                        setSubmittedMailtoUrl(null);
+                      }}
                       className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-primary text-white text-sm font-semibold hover:bg-brand-primary-dark transition cursor-pointer"
                     >
                       {t.contact.form.success.newEnquiryBtn}

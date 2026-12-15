@@ -7,7 +7,6 @@ import {
 import { AppProvider } from "@/context/AppContext";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { AppDownloadStrip } from "@/components/AppDownloadStrip";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import "./globals.css";
 
@@ -33,9 +32,9 @@ const notoSansDevanagari = Noto_Sans_Devanagari({
 });
 
 export const metadata: Metadata = {
-  title: "Balangir MIHMS | Maternal & Infant Health Monitoring System",
+  title: "Balangir | Matru Surakhya",
   description:
-    "Official public information landing page for Balangir MIHMS — Maternal & Infant Health Monitoring System, District Health Administration, Balangir, Government of Odisha.",
+    "Official public information landing page for Balangir Matru Surakhya, District Health Administration, Balangir, Government of Odisha.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -50,7 +49,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
             {children}
           </main>
-          <AppDownloadStrip />
           <Footer />
           <ScrollToTop />
         </AppProvider>

@@ -197,7 +197,7 @@ export function AboutSection() {
             <div className="h-full flex flex-col justify-between rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-white">
               <div className="relative w-full aspect-[4/3] sm:aspect-[16/11] lg:flex-1 min-h-[280px]">
                 <Image
-                  src="/images/about-care.jpg"
+                  src="/images/about-antenatal-care.jpg"
                   alt={t.about.imageAlt}
                   fill
                   loading="eager"

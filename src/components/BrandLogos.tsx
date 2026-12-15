@@ -21,10 +21,10 @@ export function IndianFlagIcon({ className = "w-5 h-3.5" }: { className?: string
 export function BalangirMihmsLogo({ className = "w-11 h-11" }: { className?: string }) {
   return (
     <Image
-      src="/image/header/govt_odisha.png"
+      src="/image/header/govtofodishalogo.png"
       alt="Government of Odisha Emblem"
-      width={72}
-      height={72}
+      width={600}
+      height={600}
       className={`${className} object-contain shrink-0`}
       loading="eager"
       fetchPriority="high"
@@ -35,10 +35,24 @@ export function BalangirMihmsLogo({ className = "w-11 h-11" }: { className?: str
 export function OdishaHealthEmblem({ className = "w-13 h-13 sm:w-14 sm:h-14" }: { className?: string }) {
   return (
     <Image
-      src="/image/header/nhm_odisha.png"
+      src="/image/header/nhm.png"
       alt="National Health Mission Odisha"
-      width={88}
-      height={88}
+      width={600}
+      height={600}
+      className={`${className} object-contain shrink-0`}
+      loading="eager"
+      fetchPriority="high"
+    />
+  );
+}
+
+export function MatruSurakhyaLogoWithName({ className = "w-13 h-13 sm:w-14 sm:h-14" }: { className?: string }) {
+  return (
+    <Image
+      src="/logo/logowithname.png"
+      alt="Matru Surakhya — Safe Mother. Healthy Child."
+      width={624}
+      height={664}
       className={`${className} object-contain shrink-0`}
       loading="eager"
       fetchPriority="high"

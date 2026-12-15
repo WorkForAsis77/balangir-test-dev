@@ -223,9 +223,9 @@ export interface TranslationContent {
 export const TRANSLATIONS: Record<Language, TranslationContent> = {
   en: {
     meta: {
-      siteTitle: "Balangir | Maternal & Infant Health Monitoring System",
+      siteTitle: "Balangir | Matru Surakhya",
       siteDescription:
-        "Official public information portal for Balangir MIHMS — Maternal & Infant Health Monitoring System, District Health Administration, Balangir, Government of Odisha.",
+        "Official public information portal for Balangir Matru Surakhya, District Health Administration, Balangir, Government of Odisha.",
       languageName: "English",
       languageNative: "English",
     },
@@ -257,11 +257,11 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     hero: {
       badge: "District Health Initiative • Balangir, Odisha",
       title: "Balangir",
-      fullName: "Maternal & Infant Health Monitoring System",
+      fullName: "Matru Surakhya",
       tagline:
         "Empowering Safe Motherhood and Healthy Beginnings Across Balangir District.",
       intro:
-        "Balangir MIHMS is a dedicated public health monitoring initiative under the Balangir District Health Administration, connecting expectant mothers, ASHA/ANM health workers, health facilities, and diagnostic centres to deliver timely antenatal care, early high-risk identification, and structured postnatal support.",
+        "Balangir Matru Surakhya is a dedicated public health monitoring initiative under the Balangir District Health Administration, connecting expectant mothers, ASHA/ANM health workers, health facilities, and diagnostic centres to deliver timely antenatal care, early high-risk identification, and structured postnatal support.",
       primaryCta: "Explore Programme",
       secondaryCta: "Contact & Enquiry",
       slides: [
@@ -318,15 +318,15 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     },
     about: {
       sectionTag: "Programme Overview",
-      title: "About Balangir MIHMS",
+      title: "About Balangir Matru Surakhya",
       subtitle:
         "Strengthening Maternal & Infant Healthcare Delivery Through Coordinated Digital Monitoring",
       paragraphs: [
-        "The Balangir Maternal & Infant Health Monitoring System (Balangir MIHMS) is a district-level public health programme designed to ensure every pregnant woman and newborn in Balangir receives complete, timely, and accessible healthcare. By uniting frontline community health workers (ASHA and ANM), public health facilities, and empanelled diagnostic services onto a single coordinated framework, the programme simplifies antenatal check-ups, essential diagnostics, and continuous follow-ups.",
-        "Special priority is placed on early identification and close monitoring of high-risk pregnancies, especially across rural, tribal, and hard-to-reach pockets of Balangir district where geographical distance and delayed referrals can impact outcomes. Through structured digital tracking, timely alerts, and community engagement, Balangir MIHMS works toward safer pregnancies, institutional deliveries, and a healthy start for every child.",
+        "Balangir Matru Surakhya is a district-level public health programme designed to ensure every pregnant woman and newborn in Balangir receives complete, timely, and accessible healthcare. By uniting frontline community health workers (ASHA and ANM), public health facilities, and empanelled diagnostic services onto a single coordinated framework, the programme simplifies antenatal check-ups, essential diagnostics, and continuous follow-ups.",
+        "Special priority is placed on early identification and close monitoring of high-risk pregnancies, especially across rural, tribal, and hard-to-reach pockets of Balangir district where geographical distance and delayed referrals can impact outcomes. Through structured digital tracking, timely alerts, and community engagement, Balangir Matru Surakhya works toward safer pregnancies, institutional deliveries, and a healthy start for every child.",
       ],
       imageAlt:
-        "Mother holding her healthy newborn baby during a postnatal checkup with a doctor at a district clinic in Balangir, Odisha",
+        "Expectant mother receiving an antenatal blood pressure and health checkup from a doctor at a clinic in Balangir, Odisha",
       imageBadgeTitle: "Safe Motherhood & Newborn Care",
       imageBadgeSub: "Coordinated District Health Support",
       highlightsTitle: "Key Programme Highlights",
@@ -435,12 +435,12 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       cards: {
         addressTitle: "Official Office Address",
         addressValue:
-          "O/o Chief District Medical & Public Health Officer (CDM & PHO), District Headquarters Hospital Campus, Balangir, Odisha – 767001",
+          "Office of the CDM&PHO, Balangir, Odisha, 767001",
         phoneTitle: "Contact Number",
-        phoneValue: "+91 6652-232245",
+        phoneValue: "06652-230263",
         phoneHours: "Mon – Sat, 10:00 AM – 5:00 PM",
         emailTitle: "Official Email",
-        emailValue: "cdmo.balangir@odisha.gov.in",
+        emailValue: "nhmbalangir@gmail.com",
         emailSub: "For official correspondence & queries",
         helplineTitle: "Health Helpline",
         helplineValue: "104 / 108",
@@ -479,25 +479,25 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
         },
         success: {
           title: "Enquiry Submitted Successfully",
-          body: "Thank you for contacting Balangir MIHMS. Your enquiry has been recorded and will be reviewed by the concerned district health cell.",
+          body: "Thank you for contacting Balangir Matru Surakhya. Your enquiry has been recorded and will be reviewed by the concerned district health cell.",
           referenceLabel: "Reference ID",
           newEnquiryBtn: "Submit Another Enquiry",
         },
       },
     },
     appDownloadStrip: {
-      title: "Download App Now",
+      title: "Mobile App Coming Soon",
       subtitle:
-        "Access all maternal & infant health services anytime, anywhere with our official mobile application",
-      getItOn: "GET IT ON",
+        "Access all maternal & infant health services anytime, anywhere with our upcoming official mobile application",
+      getItOn: "COMING SOON ON",
       googlePlay: "Google Play",
-      ariaLabel: "Download Balangir MIHMS App on Google Play Store",
+      ariaLabel: "Balangir Matru Surakhya Mobile App — Coming Soon on Google Play",
     },
   footer: {
       govtLabel: "Government of Odisha",
-      programmeName: "Balangir MIHMS",
+      programmeName: "Balangir Matru Surakhya",
       description:
-        "Maternal & Infant Health Monitoring System (MIHMS) is a public health initiative of the District Health Administration, Balangir, Odisha dedicated to safe motherhood and healthy newborn outcomes.",
+        "Matru Surakhya is a public health initiative of the District Health Administration, Balangir, Odisha dedicated to safe motherhood and healthy newborn outcomes.",
       helplineLabel: "State Health Helpline",
       quickLinksTitle: "Quick Links",
       essentialsTitle: "Portal Information",
@@ -506,15 +506,14 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       sitemap: "Sitemap",
       copyright:
         "Content Owned, Maintained and Updated by District Health Administration, Balangir, Government of Odisha.",
-      attribution:
-        "Balangir MIHMS • Public Information Portal • Designed for Accessibility (English, ଓଡ଼ିଆ, हिंदी)",
+      attribution: "Powered by",
       backToTop: "Back to top",
     },
     sitemapPage: {
       breadcrumbHome: "Home",
       title: "Website Sitemap",
       subtitle:
-        "A structured overview of all sections, informational pages, language options, and visitor accessibility features on the Balangir MIHMS portal.",
+        "A structured overview of all sections, informational pages, language options, and visitor accessibility features on the Balangir Matru Surakhya portal.",
       sectionsHeading: "Portal Structure & Sections",
       accessibilityHeading: "Accessibility & Visitor Controls",
       languagesHeading: "Supported Languages",
@@ -537,7 +536,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
                 "National, State, and Balangir District Health Administration leadership.",
             },
             {
-              label: "About Balangir MIHMS",
+              label: "About Balangir Matru Surakhya",
               href: "/#about",
               detail:
                 "Programme background, district overview, and key maternal & infant healthcare highlights.",
@@ -586,13 +585,13 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       breadcrumbHome: "Home",
       title: "Privacy Policy",
       subtitle:
-        "Official privacy guidelines for visitors using the Balangir MIHMS public information landing page.",
+        "Official privacy guidelines for visitors using the Balangir Matru Surakhya public information landing page.",
       lastUpdated: "Status: Draft policy pending final department approval",
       backToHome: "Return to Landing Page",
       sections: [
         {
           heading: "1. General Information",
-          body: "This public information portal for Balangir MIHMS (Maternal & Infant Health Monitoring System) is operated for public awareness and official communication under the District Health Administration, Balangir, Government of Odisha. Browsing this website does not automatically capture personally identifiable information.",
+          body: "This public information portal for Balangir Matru Surakhya is operated for public awareness and official communication under the District Health Administration, Balangir, Government of Odisha. Browsing this website does not automatically capture personally identifiable information.",
         },
         {
           heading: "2. Enquiry Form Information",
@@ -612,9 +611,9 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
 
   or: {
     meta: {
-      siteTitle: "ବଲାଙ୍ଗୀର | ମାତୃ ଓ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟ ନିରୀକ୍ଷଣ ପ୍ରଣାଳୀ",
+      siteTitle: "ବଲାଙ୍ଗୀର | ମାତୃ ସୁରକ୍ଷା",
       siteDescription:
-        "ବଲାଙ୍ଗୀର MIHMS — ମାତୃ ଓ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟ ନିରୀକ୍ଷଣ ପ୍ରଣାଳୀ, ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଶାସନ, ବଲାଙ୍ଗୀର, ଓଡ଼ିଶା ସରକାରଙ୍କ ସରକାରୀ ସୂଚନା ପୋର୍ଟାଲ୍।",
+        "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା — ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଶାସନ, ବଲାଙ୍ଗୀର, ଓଡ଼ିଶା ସରକାରଙ୍କ ସରକାରୀ ସୂଚନା ପୋର୍ଟାଲ୍।",
       languageName: "Odia",
       languageNative: "ଓଡ଼ିଆ",
     },
@@ -646,11 +645,11 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     hero: {
       badge: "ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ଅଭିଯାନ • ବଲାଙ୍ଗୀର, ଓଡ଼ିଶା",
       title: "ବଲାଙ୍ଗୀର",
-      fullName: "ମାତୃ ଓ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟ ନିରୀକ୍ଷଣ ପ୍ରଣାଳୀ",
+      fullName: "ମାତୃ ସୁରକ୍ଷା",
       tagline:
         "ବଲାଙ୍ଗୀର ଜିଲ୍ଲାରେ ସୁରକ୍ଷିତ ମାତୃତ୍ୱ ଏବଂ ସୁସ୍ଥ ଶୈଶବର ଆରମ୍ଭକୁ ସଶକ୍ତ କରିବା।",
       intro:
-        "ବଲାଙ୍ଗୀର MIHMS ହେଉଛି ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଶାସନ, ବଲାଙ୍ଗୀର ଅଧୀନରେ ଏକ ସମର୍ପିତ ଜନସ୍ୱାସ୍ଥ୍ୟ ନିରୀକ୍ଷଣ କାର୍ଯ୍ୟକ୍ରମ। ଏହା ଗର୍ଭବତୀ ମହିଳା, ଆଶା/ଏଏନ୍ଏମ୍ ସ୍ୱାସ୍ଥ୍ୟକର୍ମୀ, ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ର ଏବଂ ଡାଏଗ୍ନୋଷ୍ଟିକ୍ ସେଣ୍ଟରଗୁଡ଼ିକୁ ସଂଯୋଗ କରି ସମୟୋପଯୋଗୀ ପ୍ରସବପୂର୍ବ ଯତ୍ନ, ଉଚ୍ଚ-ବିପଦପୂର୍ଣ୍ଣ ଗର୍ଭାବସ୍ଥାର ପ୍ରାରମ୍ଭିକ ଚିହ୍ନଟ ଏବଂ ନିୟମିତ ପ୍ରସବୋତ୍ତର ସହାୟତା ସୁନିଶ୍ଚିତ କରେ।",
+        "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା ହେଉଛି ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଶାସନ, ବଲାଙ୍ଗୀର ଅଧୀନରେ ଏକ ସମର୍ପିତ ଜନସ୍ୱାସ୍ଥ୍ୟ ନିରୀକ୍ଷଣ କାର୍ଯ୍ୟକ୍ରମ। ଏହା ଗର୍ଭବତୀ ମହିଳା, ଆଶା/ଏଏନ୍ଏମ୍ ସ୍ୱାସ୍ଥ୍ୟକର୍ମୀ, ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ର ଏବଂ ଡାଏଗ୍ନୋଷ୍ଟିକ୍ ସେଣ୍ଟରଗୁଡ଼ିକୁ ସଂଯୋଗ କରି ସମୟୋପଯୋଗୀ ପ୍ରସବପୂର୍ବ ଯତ୍ନ, ଉଚ୍ଚ-ବିପଦପୂର୍ଣ୍ଣ ଗର୍ଭାବସ୍ଥାର ପ୍ରାରମ୍ଭିକ ଚିହ୍ନଟ ଏବଂ ନିୟମିତ ପ୍ରସବୋତ୍ତର ସହାୟତା ସୁନିଶ୍ଚିତ କରେ।",
       primaryCta: "କାର୍ଯ୍ୟକ୍ରମ ଜାଣନ୍ତୁ",
       secondaryCta: "ଯୋଗାଯୋଗ ଓ ଅନୁସନ୍ଧାନ",
       slides: [
@@ -707,15 +706,15 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     },
     about: {
       sectionTag: "କାର୍ଯ୍ୟକ୍ରମ ପରିଚୟ",
-      title: "ବଲାଙ୍ଗୀର MIHMS ବିଷୟରେ",
+      title: "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା ବିଷୟରେ",
       subtitle:
         "ସମନ୍ୱିତ ଡିଜିଟାଲ୍ ନିରୀକ୍ଷଣ ମାଧ୍ୟମରେ ମାତୃ ଓ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟସେବାକୁ ସୁଦୃଢ଼ କରିବା",
       paragraphs: [
-        "ବଲାଙ୍ଗୀର ମାତୃ ଓ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟ ନିରୀକ୍ଷଣ ପ୍ରଣାଳୀ (ବଲାଙ୍ଗୀର MIHMS) ହେଉଛି ଏକ ଜିଲ୍ଲାସ୍ତରୀୟ ଜନସ୍ୱାସ୍ଥ୍ୟ କାର୍ଯ୍ୟକ୍ରମ, ଯାହା ବଲାଙ୍ଗୀରର ପ୍ରତ୍ୟେକ ଗର୍ଭବତୀ ମହିଳା ଏବଂ ନବଜାତ ଶିଶୁଙ୍କୁ ସମ୍ପୂର୍ଣ୍ଣ, ସମୟୋପଯୋଗୀ ଏବଂ ସୁଲଭ ସ୍ୱାସ୍ଥ୍ୟସେବା ଯୋଗାଇବା ପାଇଁ ପ୍ରସ୍ତୁତ ହୋଇଛି। ଆଶା ଓ ଏଏନ୍ଏମ୍ ସ୍ୱାସ୍ଥ୍ୟକର୍ମୀ, ସରକାରୀ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ର ଏବଂ ତାଲିକାଭୁକ୍ତ ଡାଏଗ୍ନୋଷ୍ଟିକ୍ ସେଣ୍ଟରଗୁଡ଼ିକୁ ଗୋଟିଏ ପ୍ରଣାଳୀରେ ଯୋଡ଼ି ଏହା ପ୍ରସବପୂର୍ବ ପରୀକ୍ଷା, ଅତ୍ୟାବଶ୍ୟକ ପରୀକ୍ଷଣ ଏବଂ ନିୟମିତ ଅନୁସରଣକୁ ସରଳ କରିଥାଏ।",
-        "ବଲାଙ୍ଗୀର ଜିଲ୍ଲାର ଗ୍ରାମାଞ୍ଚଳ, ଆଦିବାସୀ ଏବଂ ଦୁର୍ଗମ ଅଞ୍ଚଳରେ ଉଚ୍ଚ-ବିପଦପୂର୍ଣ୍ଣ ଗର୍ଭାବସ୍ଥାର ପ୍ରାରମ୍ଭିକ ଚିହ୍ନଟ ଓ ନିରନ୍ତର ନିରୀକ୍ଷଣ ଉପରେ ବିଶେଷ ଗୁରୁତ୍ୱ ଦିଆଯାଉଛି। ଡିଜିଟାଲ୍ ଟ୍ରାକିଂ, ସମୟୋପଯୋଗୀ ସୂଚନା ଏବଂ ସାମୁଦାୟିକ ସହଭାଗିତା ମାଧ୍ୟମରେ ବଲାଙ୍ଗୀର MIHMS ସୁରକ୍ଷିତ ଗର୍ଭାବସ୍ଥା, ପ୍ରାତିଷ୍ଠାନିକ ପ୍ରସବ ଏବଂ ପ୍ରତ୍ୟେକ ଶିଶୁ ପାଇଁ ଏକ ସୁସ୍ଥ ଜୀବନର ଆରମ୍ଭ ସୁନିଶ୍ଚିତ କରୁଛି।",
+        "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା ହେଉଛି ଏକ ଜିଲ୍ଲାସ୍ତରୀୟ ଜନସ୍ୱାସ୍ଥ୍ୟ କାର୍ଯ୍ୟକ୍ରମ, ଯାହା ବଲାଙ୍ଗୀରର ପ୍ରତ୍ୟେକ ଗର୍ଭବତୀ ମହିଳା ଏବଂ ନବଜାତ ଶିଶୁଙ୍କୁ ସମ୍ପୂର୍ଣ୍ଣ, ସମୟୋପଯୋଗୀ ଏବଂ ସୁଲଭ ସ୍ୱାସ୍ଥ୍ୟସେବା ଯୋଗାଇବା ପାଇଁ ପ୍ରସ୍ତୁତ ହୋଇଛି। ଆଶା ଓ ଏଏନ୍ଏମ୍ ସ୍ୱାସ୍ଥ୍ୟକର୍ମୀ, ସରକାରୀ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ର ଏବଂ ତାଲିକାଭୁକ୍ତ ଡାଏଗ୍ନୋଷ୍ଟିକ୍ ସେଣ୍ଟରଗୁଡ଼ିକୁ ଗୋଟିଏ ପ୍ରଣାଳୀରେ ଯୋଡ଼ି ଏହା ପ୍ରସବପୂର୍ବ ପରୀକ୍ଷା, ଅତ୍ୟାବଶ୍ୟକ ପରୀକ୍ଷଣ ଏବଂ ନିୟମିତ ଅନୁସରଣକୁ ସରଳ କରିଥାଏ।",
+        "ବଲାଙ୍ଗୀର ଜିଲ୍ଲାର ଗ୍ରାମାଞ୍ଚଳ, ଆଦିବାସୀ ଏବଂ ଦୁର୍ଗମ ଅଞ୍ଚଳରେ ଉଚ୍ଚ-ବିପଦପୂର୍ଣ୍ଣ ଗର୍ଭାବସ୍ଥାର ପ୍ରାରମ୍ଭିକ ଚିହ୍ନଟ ଓ ନିରନ୍ତର ନିରୀକ୍ଷଣ ଉପରେ ବିଶେଷ ଗୁରୁତ୍ୱ ଦିଆଯାଉଛି। ଡିଜିଟାଲ୍ ଟ୍ରାକିଂ, ସମୟୋପଯୋଗୀ ସୂଚନା ଏବଂ ସାମୁଦାୟିକ ସହଭାଗିତା ମାଧ୍ୟମରେ ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା ସୁରକ୍ଷିତ ଗର୍ଭାବସ୍ଥା, ପ୍ରାତିଷ୍ଠାନିକ ପ୍ରସବ ଏବଂ ପ୍ରତ୍ୟେକ ଶିଶୁ ପାଇଁ ଏକ ସୁସ୍ଥ ଜୀବନର ଆରମ୍ଭ ସୁନିଶ୍ଚିତ କରୁଛି।",
       ],
       imageAlt:
-        "ବଲାଙ୍ଗୀର ଜିଲ୍ଲା ଚିକିତ୍ସାଳୟରେ ଜଣେ ମାଆ ନିଜ ସୁସ୍ଥ ନବଜାତ ଶିଶୁକୁ ଧରି ମହିଳା ଡାକ୍ତରଙ୍କ ନିକଟରେ ପ୍ରସବୋତ୍ତର ପରୀକ୍ଷା କରାଉଛନ୍ତି",
+        "ବଲାଙ୍ଗୀର ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରରେ ଜଣେ ଗର୍ଭବତୀ ମହିଳା ମହିଳା ଡାକ୍ତରଙ୍କ ନିକଟରେ ପ୍ରସବପୂର୍ବ ରକ୍ତଚାପ ଓ ସ୍ୱାସ୍ଥ୍ୟ ପରୀକ୍ଷା କରାଉଛନ୍ତି",
       imageBadgeTitle: "ସୁରକ୍ଷିତ ମାତୃତ୍ୱ ଓ ନବଜାତ ଯତ୍ନ",
       imageBadgeSub: "ସମନ୍ୱିତ ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ସହାୟତା",
       highlightsTitle: "କାର୍ଯ୍ୟକ୍ରମର ପ୍ରମୁଖ ବୈଶିଷ୍ଟ୍ୟ",
@@ -824,12 +823,12 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       cards: {
         addressTitle: "ସରକାରୀ କାର୍ଯ୍ୟାଳୟ ଠିକଣା",
         addressValue:
-          "ଜିଲ୍ଲା ମୁଖ୍ୟ ଚିକିତ୍ସା ଓ ଜନସ୍ୱାସ୍ଥ୍ୟ ଅଧିକାରୀଙ୍କ କାର୍ଯ୍ୟାଳୟ (CDM & PHO), ଜିଲ୍ଲା ମୁଖ୍ୟ ଚିକିତ୍ସାଳୟ ପରିସର, ବଲାଙ୍ଗୀର, ଓଡ଼ିଶା – ୭୬୭୦୦୧",
+          "CDM&PHO କାର୍ଯ୍ୟାଳୟ, ବଲାଙ୍ଗୀର, ଓଡ଼ିଶା, ୭୬୭୦୦୧",
         phoneTitle: "ଯୋଗାଯୋଗ ନମ୍ବର",
-        phoneValue: "+91 6652-232245",
+        phoneValue: "06652-230263",
         phoneHours: "ସୋମବାର – ଶନିବାର, ପୂର୍ବାହ୍ନ ୧୦:୦୦ – ଅପରାହ୍ନ ୫:୦୦",
         emailTitle: "ସରକାରୀ ଇମେଲ୍",
-        emailValue: "cdmo.balangir@odisha.gov.in",
+        emailValue: "nhmbalangir@gmail.com",
         emailSub: "ସରକାରୀ ପତ୍ରାଚାର ଓ ଅନୁସନ୍ଧାନ ପାଇଁ",
         helplineTitle: "ସ୍ୱାସ୍ଥ୍ୟ ହେଲ୍ପଲାଇନ୍",
         helplineValue: "104 / 108",
@@ -868,25 +867,25 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
         },
         success: {
           title: "ଅନୁସନ୍ଧାନ ସଫଳତାର ସହ ଦାଖଲ ହୋଇଛି",
-          body: "ବଲାଙ୍ଗୀର MIHMS ସହିତ ଯୋଗାଯୋଗ କରିଥିବାରୁ ଧନ୍ୟବାଦ। ଆପଣଙ୍କ ଅନୁସନ୍ଧାନ ପଞ୍ଜୀକୃତ ହୋଇଛି ଏବଂ ସମ୍ପୃକ୍ତ ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ସେଲ୍ ଦ୍ୱାରା ସମୀକ୍ଷା କରାଯିବ।",
+          body: "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା ସହିତ ଯୋଗାଯୋଗ କରିଥିବାରୁ ଧନ୍ୟବାଦ। ଆପଣଙ୍କ ଅନୁସନ୍ଧାନ ପଞ୍ଜୀକୃତ ହୋଇଛି ଏବଂ ସମ୍ପୃକ୍ତ ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ସେଲ୍ ଦ୍ୱାରା ସମୀକ୍ଷା କରାଯିବ।",
           referenceLabel: "ରେଫରେନ୍ସ ନମ୍ବର",
           newEnquiryBtn: "ଅନ୍ୟ ଏକ ଅନୁସନ୍ଧାନ ଦାଖଲ କରନ୍ତୁ",
         },
       },
     },
     appDownloadStrip: {
-      title: "ଏବେ ଆପ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      title: "ମୋବାଇଲ୍ ଆପ୍ ଖୁବ୍ ଶୀଘ୍ର ଆସୁଛି",
       subtitle:
-        "ଆମର ଅଫିସିଆଲ୍ ମୋବାଇଲ୍ ଆପ୍ଲିକେସନ୍ ସହ ସମସ୍ତ ସେବାଗୁଡ଼ିକ ସର୍ବଦା, ସର୍ବତ୍ର ପ୍ରାପ୍ତ କରନ୍ତୁ",
-      getItOn: "ଉପଲବ୍ଧ ଅଛି",
+        "ଆମର ଆଗାମୀ ଅଫିସିଆଲ୍ ମୋବାଇଲ୍ ଆପ୍ଲିକେସନ୍ ସହ ସମସ୍ତ ମାତୃ ଓ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟ ସେବା ସର୍ବଦା, ସର୍ବତ୍ର ପ୍ରାପ୍ତ କରନ୍ତୁ",
+      getItOn: "ଖୁବ୍ ଶୀଘ୍ର ଆସୁଛି",
       googlePlay: "ଗୁଗଲ୍ ପ୍ଲେ",
-      ariaLabel: "ଗୁଗଲ୍ ପ୍ଲେ ଷ୍ଟୋରରୁ ବଲାଙ୍ଗୀର MIHMS ଆପ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      ariaLabel: "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା ମୋବାଇଲ୍ ଆପ୍ — ଗୁଗଲ୍ ପ୍ଲେରେ ଖୁବ୍ ଶୀଘ୍ର ଆସୁଛି",
     },
   footer: {
       govtLabel: "ଓଡ଼ିଶା ସରକାର",
-      programmeName: "ବଲାଙ୍ଗୀର MIHMS",
+      programmeName: "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା",
       description:
-        "ମାତୃ ଓ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟ ନିରୀକ୍ଷଣ ପ୍ରଣାଳୀ (MIHMS) ହେଉଛି ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଶାସନ, ବଲାଙ୍ଗୀର, ଓଡ଼ିଶାର ଏକ ଜନସ୍ୱାସ୍ଥ୍ୟ ଅଭିଯାନ, ଯାହା ସୁରକ୍ଷିତ ମାତୃତ୍ୱ ଏବଂ ସୁସ୍ଥ ନବଜାତ ଶିଶୁଙ୍କ ପାଇଁ ସମର୍ପିତ।",
+        "ମାତୃ ସୁରକ୍ଷା ହେଉଛି ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଶାସନ, ବଲାଙ୍ଗୀର, ଓଡ଼ିଶାର ଏକ ଜନସ୍ୱାସ୍ଥ୍ୟ ଅଭିଯାନ, ଯାହା ସୁରକ୍ଷିତ ମାତୃତ୍ୱ ଏବଂ ସୁସ୍ଥ ନବଜାତ ଶିଶୁଙ୍କ ପାଇଁ ସମର୍ପିତ।",
       helplineLabel: "ରାଜ୍ୟ ସ୍ୱାସ୍ଥ୍ୟ ହେଲ୍ପଲାଇନ୍",
       quickLinksTitle: "ଦ୍ରୁତ ଲିଙ୍କ୍",
       essentialsTitle: "ପୋର୍ଟାଲ୍ ସୂଚନା",
@@ -895,15 +894,14 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       sitemap: "ସାଇଟ୍‌ମ୍ୟାପ୍",
       copyright:
         "ବିଷୟବସ୍ତୁ ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଶାସନ, ବଲାଙ୍ଗୀର, ଓଡ଼ିଶା ସରକାରଙ୍କ ଦ୍ୱାରା ପରିଚାଳିତ ଓ ଅଦ୍ୟତନ କରାଯାଇଛି।",
-      attribution:
-        "ବଲାଙ୍ଗୀର MIHMS • ଜନସୂଚନା ପୋର୍ଟାଲ୍ • ସୁଗମତା ପାଇଁ ପ୍ରସ୍ତୁତ (English, ଓଡ଼ିଆ, हिंदी)",
+      attribution: "Powered by",
       backToTop: "ଉପରକୁ ଯାଆନ୍ତୁ",
     },
     sitemapPage: {
       breadcrumbHome: "ମୁଖ୍ୟ ପୃଷ୍ଠା",
       title: "ୱେବସାଇଟ୍ ସାଇଟ୍‌ମ୍ୟାପ୍",
       subtitle:
-        "ବଲାଙ୍ଗୀର MIHMS ପୋର୍ଟାଲ୍‌ରେ ଥିବା ସମସ୍ତ ବିଭାଗ, ସୂଚନା ପୃଷ୍ଠା, ଭାଷା ବିକଳ୍ପ ଏବଂ ସୁଗମତା ସୁବିଧାର ସଂଗଠିତ ତାଲିକା।",
+        "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା ପୋର୍ଟାଲ୍‌ରେ ଥିବା ସମସ୍ତ ବିଭାଗ, ସୂଚନା ପୃଷ୍ଠା, ଭାଷା ବିକଳ୍ପ ଏବଂ ସୁଗମତା ସୁବିଧାର ସଂଗଠିତ ତାଲିକା।",
       sectionsHeading: "ପୋର୍ଟାଲ୍ ସଂରଚନା ଓ ବିଭାଗ",
       accessibilityHeading: "ସୁଗମତା ଓ ପରିଦର୍ଶକ ନିୟନ୍ତ୍ରଣ",
       languagesHeading: "ଉପଲବ୍ଧ ଭାଷା",
@@ -926,7 +924,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
                 "ଜାତୀୟ, ରାଜ୍ୟ ଏବଂ ବଲାଙ୍ଗୀର ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଶାସନର ନେତୃତ୍ୱ।",
             },
             {
-              label: "ବଲାଙ୍ଗୀର MIHMS ବିଷୟରେ",
+              label: "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା ବିଷୟରେ",
               href: "/#about",
               detail:
                 "କାର୍ଯ୍ୟକ୍ରମର ପୃଷ୍ଠଭୂମି, ଜିଲ୍ଲା ପରିଚୟ ଏବଂ ମାତୃ ଓ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟସେବାର ପ୍ରମୁଖ ବୈଶିଷ୍ଟ୍ୟ।",
@@ -973,13 +971,13 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       breadcrumbHome: "ମୁଖ୍ୟ ପୃଷ୍ଠା",
       title: "ଗୋପନୀୟତା ନୀତି",
       subtitle:
-        "ବଲାଙ୍ଗୀର MIHMS ଜନସୂଚନା ୱେବସାଇଟ୍ ବ୍ୟବହାର କରୁଥିବା ପରିଦର୍ଶକଙ୍କ ପାଇଁ ଗୋପନୀୟତା ନିର୍ଦ୍ଦେଶାବଳୀ।",
+        "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା ଜନସୂଚନା ୱେବସାଇଟ୍ ବ୍ୟବହାର କରୁଥିବା ପରିଦର୍ଶକଙ୍କ ପାଇଁ ଗୋପନୀୟତା ନିର୍ଦ୍ଦେଶାବଳୀ।",
       lastUpdated: "ସ୍ଥିତି: ଚୂଡ଼ାନ୍ତ ବିଭାଗୀୟ ଅନୁମୋଦନ ଅପେକ୍ଷାରେ",
       backToHome: "ମୁଖ୍ୟ ପୃଷ୍ଠାକୁ ଫେରନ୍ତୁ",
       sections: [
         {
           heading: "୧. ସାଧାରଣ ସୂଚନା",
-          body: "ବଲାଙ୍ଗୀର MIHMS (ମାତୃ ଓ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟ ନିରୀକ୍ଷଣ ପ୍ରଣାଳୀ) ର ଏହି ଜନସୂଚନା ପୋର୍ଟାଲ୍ ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଶାସନ, ବଲାଙ୍ଗୀର, ଓଡ଼ିଶା ସରକାରଙ୍କ ଅଧୀନରେ ଜନସଚେତନତା ଓ ସରକାରୀ ଯୋଗାଯୋଗ ପାଇଁ ପରିଚାଳିତ। ଏହି ୱେବସାଇଟ୍ ପରିଦର୍ଶନ କରିବା ଦ୍ୱାରା କୌଣସି ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ସ୍ୱୟଂଚାଳିତ ଭାବେ ସଂଗ୍ରହ ହୁଏ ନାହିଁ।",
+          body: "ବଲାଙ୍ଗୀର ମାତୃ ସୁରକ୍ଷା ର ଏହି ଜନସୂଚନା ପୋର୍ଟାଲ୍ ଜିଲ୍ଲା ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଶାସନ, ବଲାଙ୍ଗୀର, ଓଡ଼ିଶା ସରକାରଙ୍କ ଅଧୀନରେ ଜନସଚେତନତା ଓ ସରକାରୀ ଯୋଗାଯୋଗ ପାଇଁ ପରିଚାଳିତ। ଏହି ୱେବସାଇଟ୍ ପରିଦର୍ଶନ କରିବା ଦ୍ୱାରା କୌଣସି ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ସ୍ୱୟଂଚାଳିତ ଭାବେ ସଂଗ୍ରହ ହୁଏ ନାହିଁ।",
         },
         {
           heading: "୨. ଅନୁସନ୍ଧାନ ଫର୍ମ ତଥ୍ୟ",
@@ -999,9 +997,9 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
 
   hi: {
     meta: {
-      siteTitle: "बलांगीर | मातृ एवं शिशु स्वास्थ्य निगरानी प्रणाली",
+      siteTitle: "बलांगीर | Matru Surakhya",
       siteDescription:
-        "बलांगीर MIHMS — मातृ एवं शिशु स्वास्थ्य निगरानी प्रणाली, जिला स्वास्थ्य प्रशासन, बलांगीर, ओडिशा सरकार का आधिकारिक जन सूचना पोर्टल।",
+        "बलांगीर Matru Surakhya — जिला स्वास्थ्य प्रशासन, बलांगीर, ओडिशा सरकार का आधिकारिक जन सूचना पोर्टल।",
       languageName: "Hindi",
       languageNative: "हिंदी",
     },
@@ -1033,11 +1031,11 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     hero: {
       badge: "जिला स्वास्थ्य पहल • बलांगीर, ओडिशा",
       title: "बलांगीर",
-      fullName: "मातृ एवं शिशु स्वास्थ्य निगरानी प्रणाली",
+      fullName: "Matru Surakhya",
       tagline:
         "बलांगीर जिले में सुरक्षित मातृत्व और स्वस्थ शिशु जीवन की शुरुआत को सशक्त बनाना।",
       intro:
-        "बलांगीर MIHMS, जिला स्वास्थ्य प्रशासन, बलांगीर के अंतर्गत एक समर्पित जन स्वास्थ्य निगरानी पहल है। यह गर्भवती महिलाओं, आशा/एएनएम स्वास्थ्य कार्यकर्ताओं, स्वास्थ्य केंद्रों और डायग्नोस्टिक केंद्रों को जोड़कर समय पर प्रसवपूर्व देखभाल, उच्च-जोखिम गर्भावस्था की शीघ्र पहचान और सुव्यवस्थित प्रसवोत्तर सहायता सुनिश्चित करती है।",
+        "बलांगीर Matru Surakhya, जिला स्वास्थ्य प्रशासन, बलांगीर के अंतर्गत एक समर्पित जन स्वास्थ्य निगरानी पहल है। यह गर्भवती महिलाओं, आशा/एएनएम स्वास्थ्य कार्यकर्ताओं, स्वास्थ्य केंद्रों और डायग्नोस्टिक केंद्रों को जोड़कर समय पर प्रसवपूर्व देखभाल, उच्च-जोखिम गर्भावस्था की शीघ्र पहचान और सुव्यवस्थित प्रसवोत्तर सहायता सुनिश्चित करती है।",
       primaryCta: "कार्यक्रम के बारे में जानें",
       secondaryCta: "संपर्क एवं पूछताछ",
       slides: [
@@ -1094,15 +1092,15 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     },
     about: {
       sectionTag: "कार्यक्रम परिचय",
-      title: "बलांगीर MIHMS के बारे में",
+      title: "बलांगीर Matru Surakhya के बारे में",
       subtitle:
         "समन्वित डिजिटल निगरानी के माध्यम से मातृ एवं शिशु स्वास्थ्य सेवाओं का सुदृढ़ीकरण",
       paragraphs: [
-        "बलांगीर मातृ एवं शिशु स्वास्थ्य निगरानी प्रणाली (बलांगीर MIHMS) एक जिला-स्तरीय जन स्वास्थ्य कार्यक्रम है, जिसका उद्देश्य यह सुनिश्चित करना है कि बलांगीर की प्रत्येक गर्भवती महिला और नवजात शिशु को पूर्ण, समयबद्ध और सुलभ स्वास्थ्य देखभाल मिले। आशा व एएनएम कार्यकर्ताओं, सरकारी स्वास्थ्य संस्थानों और सूचीबद्ध डायग्नोस्टिक केंद्रों को एक साझा ढाँचे से जोड़कर यह प्रणाली प्रसवपूर्व जाँच, आवश्यक परीक्षण और नियमित फॉलो-अप को सुगम बनाती है।",
-        "विशेष रूप से बलांगीर के ग्रामीण, जनजातीय और दुर्गम क्षेत्रों में उच्च-जोखिम गर्भावस्था की प्रारंभिक पहचान और निरंतर निगरानी को प्राथमिकता दी जाती है। डिजिटल ट्रैकिंग, समय पर सूचना और सामुदायिक सहभागिता के माध्यम से बलांगीर MIHMS सुरक्षित गर्भावस्था, संस्थागत प्रसव और हर शिशु के स्वस्थ भविष्य की दिशा में कार्यरत है।",
+        "बलांगीर Matru Surakhya एक जिला-स्तरीय जन स्वास्थ्य कार्यक्रम है, जिसका उद्देश्य यह सुनिश्चित करना है कि बलांगीर की प्रत्येक गर्भवती महिला और नवजात शिशु को पूर्ण, समयबद्ध और सुलभ स्वास्थ्य देखभाल मिले। आशा व एएनएम कार्यकर्ताओं, सरकारी स्वास्थ्य संस्थानों और सूचीबद्ध डायग्नोस्टिक केंद्रों को एक साझा ढाँचे से जोड़कर यह प्रणाली प्रसवपूर्व जाँच, आवश्यक परीक्षण और नियमित फॉलो-अप को सुगम बनाती है।",
+        "विशेष रूप से बलांगीर के ग्रामीण, जनजातीय और दुर्गम क्षेत्रों में उच्च-जोखिम गर्भावस्था की प्रारंभिक पहचान और निरंतर निगरानी को प्राथमिकता दी जाती है। डिजिटल ट्रैकिंग, समय पर सूचना और सामुदायिक सहभागिता के माध्यम से बलांगीर Matru Surakhya सुरक्षित गर्भावस्था, संस्थागत प्रसव और हर शिशु के स्वस्थ भविष्य की दिशा में कार्यरत है।",
       ],
       imageAlt:
-        "बलांगीर के जिला क्लिनिक में महिला डॉक्टर द्वारा प्रसवोत्तर जाँच के दौरान अपने स्वस्थ नवजात शिशु को गोद में लिए प्रसन्न माँ",
+        "बलांगीर के स्वास्थ्य केंद्र में महिला डॉक्टर द्वारा प्रसवपूर्व रक्तचाप व स्वास्थ्य जाँच कराती हुई गर्भवती महिला",
       imageBadgeTitle: "सुरक्षित मातृत्व एवं नवजात देखभाल",
       imageBadgeSub: "समन्वित जिला स्वास्थ्य सहायता",
       highlightsTitle: "प्रमुख कार्यक्रम विशेषताएँ",
@@ -1211,12 +1209,12 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       cards: {
         addressTitle: "आधिकारिक कार्यालय पता",
         addressValue:
-          "मुख्य जिला चिकित्सा एवं जन स्वास्थ्य अधिकारी कार्यालय (CDM & PHO), जिला मुख्यालय अस्पताल परिसर, बलांगीर, ओडिशा – 767001",
+          "CDM&PHO कार्यालय, बलांगीर, ओडिशा, 767001",
         phoneTitle: "संपर्क नंबर",
-        phoneValue: "+91 6652-232245",
+        phoneValue: "06652-230263",
         phoneHours: "सोमवार – शनिवार, प्रातः 10:00 – सायं 5:00",
         emailTitle: "आधिकारिक ईमेल",
-        emailValue: "cdmo.balangir@odisha.gov.in",
+        emailValue: "nhmbalangir@gmail.com",
         emailSub: "आधिकारिक पत्राचार एवं पूछताछ हेतु",
         helplineTitle: "स्वास्थ्य हेल्पलाइन",
         helplineValue: "104 / 108",
@@ -1255,25 +1253,25 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
         },
         success: {
           title: "पूछताछ सफलतापूर्वक सबमिट हो गई",
-          body: "बलांगीर MIHMS से संपर्क करने के लिए धन्यवाद। आपकी पूछताछ दर्ज कर ली गई है और संबंधित जिला स्वास्थ्य प्रकोष्ठ द्वारा इसकी समीक्षा की जाएगी।",
+          body: "बलांगीर Matru Surakhya से संपर्क करने के लिए धन्यवाद। आपकी पूछताछ दर्ज कर ली गई है और संबंधित जिला स्वास्थ्य प्रकोष्ठ द्वारा इसकी समीक्षा की जाएगी।",
           referenceLabel: "संदर्भ संख्या",
           newEnquiryBtn: "नई पूछताछ सबमिट करें",
         },
       },
     },
     appDownloadStrip: {
-      title: "अभी ऐप डाउनलोड करें",
+      title: "मोबाइल ऐप जल्द आ रहा है",
       subtitle:
-        "हमारे आधिकारिक मोबाइल एप्लिकेशन के साथ सभी सेवाएं कभी भी, कहीं भी प्राप्त करें",
-      getItOn: "उपलब्ध है",
+        "हमारे आगामी आधिकारिक मोबाइल एप्लिकेशन के साथ सभी मातृ एवं शिशु स्वास्थ्य सेवाएं कभी भी, कहीं भी प्राप्त करें",
+      getItOn: "जल्द आ रहा है",
       googlePlay: "गूगल प्ले",
-      ariaLabel: "गूगल प्ले स्टोर से बलांगीर MIHMS ऐप डाउनलोड करें",
+      ariaLabel: "बलांगीर Matru Surakhya मोबाइल ऐप — गूगल प्ले पर जल्द आ रहा है",
     },
   footer: {
       govtLabel: "ओडिशा सरकार",
-      programmeName: "बलांगीर MIHMS",
+      programmeName: "बलांगीर Matru Surakhya",
       description:
-        "मातृ एवं शिशु स्वास्थ्य निगरानी प्रणाली (MIHMS) जिला स्वास्थ्य प्रशासन, बलांगीर, ओडिशा की एक जन स्वास्थ्य पहल है, जो सुरक्षित मातृत्व और स्वस्थ नवजात शिशु के लिए समर्पित है।",
+        "Matru Surakhya जिला स्वास्थ्य प्रशासन, बलांगीर, ओडिशा की एक जन स्वास्थ्य पहल है, जो सुरक्षित मातृत्व और स्वस्थ नवजात शिशु के लिए समर्पित है।",
       helplineLabel: "राज्य स्वास्थ्य हेल्पलाइन",
       quickLinksTitle: "त्वरित लिंक",
       essentialsTitle: "पोर्टल जानकारी",
@@ -1282,15 +1280,14 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       sitemap: "साइटमैप",
       copyright:
         "सामग्री का स्वामित्व, रखरखाव और अद्यतन जिला स्वास्थ्य प्रशासन, बलांगीर, ओडिशा सरकार द्वारा किया जाता है।",
-      attribution:
-        "बलांगीर MIHMS • जन सूचना पोर्टल • सुगम्यता हेतु निर्मित (English, ଓଡ଼ିଆ, हिंदी)",
+      attribution: "Powered by",
       backToTop: "शीर्ष पर जाएँ",
     },
     sitemapPage: {
       breadcrumbHome: "मुख्य पृष्ठ",
       title: "वेबसाइट साइटमैप",
       subtitle:
-        "बलांगीर MIHMS पोर्टल के सभी अनुभागों, सूचना पृष्ठों, भाषा विकल्पों और सुगम्यता सुविधाओं का संरचित विवरण।",
+        "बलांगीर Matru Surakhya पोर्टल के सभी अनुभागों, सूचना पृष्ठों, भाषा विकल्पों और सुगम्यता सुविधाओं का संरचित विवरण।",
       sectionsHeading: "पोर्टल संरचना एवं अनुभाग",
       accessibilityHeading: "सुगम्यता एवं आगंतुक नियंत्रण",
       languagesHeading: "उपलब्ध भाषाएँ",
@@ -1313,7 +1310,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
                 "राष्ट्रीय, राज्य एवं बलांगीर जिला स्वास्थ्य प्रशासन का नेतृत्व।",
             },
             {
-              label: "बलांगीर MIHMS के बारे में",
+              label: "बलांगीर Matru Surakhya के बारे में",
               href: "/#about",
               detail:
                 "कार्यक्रम की पृष्ठभूमि, जिला परिचय और मातृ एवं शिशु स्वास्थ्य की प्रमुख विशेषताएँ।",
@@ -1360,13 +1357,13 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       breadcrumbHome: "मुख्य पृष्ठ",
       title: "गोपनीयता नीति",
       subtitle:
-        "बलांगीर MIHMS जन सूचना पोर्टल का उपयोग करने वाले आगंतुकों के लिए गोपनीयता दिशानिर्देश।",
+        "बलांगीर Matru Surakhya जन सूचना पोर्टल का उपयोग करने वाले आगंतुकों के लिए गोपनीयता दिशानिर्देश।",
       lastUpdated: "स्थिति: अंतिम विभागीय स्वीकृति लंबित",
       backToHome: "मुख्य पृष्ठ पर लौटें",
       sections: [
         {
           heading: "1. सामान्य जानकारी",
-          body: "बलांगीर MIHMS (मातृ एवं शिशु स्वास्थ्य निगरानी प्रणाली) का यह जन सूचना पोर्टल जिला स्वास्थ्य प्रशासन, बलांगीर, ओडिशा सरकार के अंतर्गत जन जागरूकता एवं आधिकारिक संवाद हेतु संचालित है। इस वेबसाइट को देखने से कोई व्यक्तिगत पहचान योग्य जानकारी स्वचालित रूप से एकत्र नहीं होती है।",
+          body: "बलांगीर Matru Surakhya का यह जन सूचना पोर्टल जिला स्वास्थ्य प्रशासन, बलांगीर, ओडिशा सरकार के अंतर्गत जन जागरूकता एवं आधिकारिक संवाद हेतु संचालित है। इस वेबसाइट को देखने से कोई व्यक्तिगत पहचान योग्य जानकारी स्वचालित रूप से एकत्र नहीं होती है।",
         },
         {
           heading: "2. पूछताछ फ़ॉर्म की जानकारी",

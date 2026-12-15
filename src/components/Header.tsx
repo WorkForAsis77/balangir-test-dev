@@ -5,7 +5,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { useApp } from "@/context/AppContext";
-import { BalangirMihmsLogo, OdishaHealthEmblem } from "./BrandLogos";
+import {
+  BalangirMihmsLogo,
+  MatruSurakhyaLogoWithName,
+  OdishaHealthEmblem,
+} from "./BrandLogos";
 import { TopBar } from "./TopBar";
 
 const SECTION_IDS = ["home", "about", "purpose-vision", "contact"] as const;
@@ -84,33 +88,41 @@ export function Header() {
         }`}
       >
         <div className="site-container home-large-bleed">
-          <div className="flex items-center justify-between gap-3 py-2.5 sm:py-3">
+          <div className="flex items-center justify-between gap-3 py-2 sm:py-2.5">
             {/* Approved Programme & Department Logo Area */}
             <Link
               href={isHomePage ? "#home" : "/"}
               className="flex items-center gap-2.5 sm:gap-3.5 min-w-0 group"
               onClick={() => setMobileMenuOpen(false)}
             >
-              <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-                <BalangirMihmsLogo className="w-10 h-10 sm:w-12 sm:h-12 transition-transform group-hover:scale-105" />
-                <span className="md:hidden">
-                  <OdishaHealthEmblem className="w-11 h-11 sm:w-13 sm:h-13 transition-transform group-hover:scale-105" />
-                </span>
+              <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+                <BalangirMihmsLogo className="w-12 h-12 sm:w-14 sm:h-14 lg:w-15 lg:h-15 transition-transform group-hover:scale-105" />
+                <span className="h-9 sm:h-11 lg:h-12 w-px bg-slate-200" aria-hidden="true" />
+                <OdishaHealthEmblem className="w-15 h-15 sm:w-17 sm:h-17 lg:w-19 lg:h-19 -my-1.5 transition-transform group-hover:scale-105" />
+                <span className="h-9 sm:h-11 lg:h-12 w-px bg-slate-200" aria-hidden="true" />
+                <MatruSurakhyaLogoWithName className="w-13 h-13 sm:w-15 sm:h-15 lg:w-16 lg:h-16 transition-transform group-hover:scale-105" />
               </div>
-              <div className="min-w-0">
-                <span className="block text-base sm:text-xl font-bold text-brand-primary leading-tight tracking-tight truncate">
-                  {t.nav.brandName}
-                </span>
-                <span className="block text-[11px] sm:text-xs font-medium text-brand-topbar leading-snug truncate">
-                  {t.nav.brandSubtitle}
-                </span>
-              </div>
-              <div className="hidden md:flex items-center gap-2.5 pl-3 ml-1 border-l border-slate-200">
-                <OdishaHealthEmblem className="w-12 h-12 lg:w-14 lg:h-14 transition-transform group-hover:scale-105" />
-                <span className="text-[11px] leading-tight text-slate-600 max-w-[165px]">
-                  {t.nav.departmentLabel}
-                </span>
-              </div>
+              {(t.nav.brandName || t.nav.brandSubtitle) && (
+                <div className="min-w-0">
+                  {t.nav.brandName && (
+                    <span className="block text-base sm:text-xl font-bold text-brand-primary leading-tight tracking-tight truncate">
+                      {t.nav.brandName}
+                    </span>
+                  )}
+                  {t.nav.brandSubtitle && (
+                    <span className="block text-[11px] sm:text-xs font-medium text-brand-topbar leading-snug truncate">
+                      {t.nav.brandSubtitle}
+                    </span>
+                  )}
+                </div>
+              )}
+              {t.nav.departmentLabel && (
+                <div className="hidden md:flex items-center gap-2.5 pl-3 ml-1 border-l border-slate-200">
+                  <span className="text-[11px] leading-tight text-slate-600 max-w-[165px]">
+                    {t.nav.departmentLabel}
+                  </span>
+                </div>
+              )}
             </Link>
 
             {/* Desktop Navigation */}

@@ -60,15 +60,15 @@ export function PlayStoreDownloadWidget() {
 
   return (
     <aside
-      aria-label="Download Balangir MIHMS App on Google Play"
+      aria-label="Download Balangir Matru Surakhya App on Google Play"
       className="fixed right-0 top-1/2 -translate-y-1/2 z-40 pointer-events-none select-none"
     >
       <a
         href={PLAY_STORE_URL}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Download Balangir MIHMS App on Google Play Store"
-        title="Download Balangir MIHMS App on Google Play"
+        aria-label="Download Balangir Matru Surakhya App on Google Play Store"
+        title="Download Balangir Matru Surakhya App on Google Play"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         style={{
@@ -86,7 +86,7 @@ export function PlayStoreDownloadWidget() {
       >
         <Image
           src="/images/mihms_app_avatar.png"
-          alt="Healthcare Assistant - Download Balangir MIHMS App on Google Play"
+          alt="Healthcare Assistant - Download Balangir Matru Surakhya App on Google Play"
           width={400}
           height={400}
           className="w-32 sm:w-40 md:w-48 lg:w-52 h-auto object-contain block select-none"
